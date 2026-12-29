@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "leadled-clockotron",
+	"name": "leadled-clockotron",
+	"shortname": "Clockotron",
+	"description": "Controls the Clockotron clock and timer software for vMix",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-leadled-clockotron.git",
+	"bugs": "https://github.com/bitfocus/companion-module-leadled-clockotron/issues",
+	"maintainers": [
+		{
+			"name": "Devon Lamond",
+			"email": "devon@leadled.io"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "LEAD LED",
+	"products": ["Clockotron"],
+	"keywords": ["Clock", "Timer", "vMix"]
+}
