@@ -1,26 +1,15 @@
 {
 	"name": "leadled-clockotron",
-	"version": "1.0.3",
-	"keywords": [
-		"Vmix, Clock, Timer"
-	],
-	"manufacturer": "LEAD LED",
-	"product": "Clockotron",
-	"shortname": "Clockotron",
-	"description": "Send Clock and Timer values directly to vMix Text Inputs",
-	"main": "index.js",
+	"version": "2.0.0",
+	"main": "src/main.js",
+	"type": "module",
+	"scripts": {
+		"format": "prettier -w .",
+		"package": "companion-module-build",
+		"test": "node --test"
+	},
 	"author": "Devon Lamond <devon@leadled.io>",
 	"license": "MIT",
-	"dependencies": {},
-	"devDependencies": {
-		"eslint": "^6.1.0"
-	},
-	"directories": {
-		"lib": "lib"
-	},
-	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1"
-	},
 	"homepage": "https://github.com/bitfocus/companion-module-leadled-clockotron#readme",
 	"bugs": {
 		"url": "https://github.com/bitfocus/companion-module-leadled-clockotron/issues"
@@ -29,5 +18,17 @@
 		"type": "git",
 		"url": "git+https://github.com/bitfocus/companion-module-leadled-clockotron.git"
 	},
-	"api_version": "1.0.0"
+	"engines": {
+		"node": "^26",
+		"yarn": "^4"
+	},
+	"dependencies": {
+		"@companion-module/base": "~2.2.2"
+	},
+	"devDependencies": {
+		"@companion-module/tools": "^3.2.2",
+		"prettier": "^3.9.9"
+	},
+	"prettier": "@companion-module/tools/.prettierrc.json",
+	"packageManager": "yarn@4.18.1"
 }
